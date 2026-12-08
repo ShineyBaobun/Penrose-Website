@@ -290,7 +290,7 @@ body, html {
   }
 @media screen and (max-width: 500px) {
   .contentcontainer {
-    flex-direction: column;
+    flex-direction: row;
     gap: 1rem;
     padding-left: 1%;
     padding-right: 1%;
@@ -527,17 +527,15 @@ body, html {
   }
 }
 
-@media screen and (max-width:400px) {
+@media screen and (max-width:500px) {
   .mobileheader {
     display: none;
   }
   .headerbar{
-    gap: 0rem;
     padding-top: 4%;
     padding-bottom: 4%;
     padding-left: 2%;
     padding-right: 2%;
-    align-items: flex-start;
   }
   .headerbar .writebutton{
     padding: 15px 10px;
