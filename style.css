@@ -525,6 +525,18 @@ body, html {
   .small {
     display: none;
   }
+  
+}
+
+@media screen and (max-width:400px) {
+  .mobileheader {
+    display: none;
+  }
+  .headerbar{
+    gap: 0rem;
+    padding-top: 4%;
+    padding-bottom: 4%;
+  }
 }
 
 
