@@ -89,9 +89,6 @@ body, html {
     top: 65%;
     transform: translate(-10%, -45%);
     }
-    .BannerText, p {
-      font-size: 16px;
-    }
    }
 
    @media screen and (max-width:700px) {
