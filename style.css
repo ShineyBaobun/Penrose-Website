@@ -537,7 +537,7 @@ body, html {
     padding-bottom: 4%;
     padding-left: 2%;
     padding-right: 2%;
-    align-items: normal;
+    align-items: flex-start;
   }
   .headerbar .writebutton{
     padding: 15px 10px;
