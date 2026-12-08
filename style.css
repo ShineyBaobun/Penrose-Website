@@ -525,7 +525,6 @@ body, html {
   .small {
     display: none;
   }
-  
 }
 
 @media screen and (max-width:400px) {
@@ -538,6 +537,9 @@ body, html {
     padding-bottom: 4%;
     padding-left: 2%;
     padding-right: 2%;
+  }
+  .headerbar .writebutton{
+    padding: 15px 10px;
   }
 }
 
