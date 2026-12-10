@@ -35,6 +35,11 @@ body, html {
     color:#5c5558;
    }
 
+   h4 {
+    color:#5c5558;
+    font-weight: normal;
+   }
+
    li {
     color:#5c5558
    }
@@ -55,8 +60,8 @@ body, html {
    }
    .Bannerimage {
     max-width: 100%;
-    width: auto;
-    height: auto;
+    width: 100%;
+    height: 100%;
     display: block;
     object-fit: contain;
     justify-content: center;
@@ -89,6 +94,9 @@ body, html {
     top: 65%;
     transform: translate(-10%, -45%);
     }
+    .BannerText, p {
+      font-size: 16px;
+    }
    }
 
    @media screen and (max-width:700px) {
@@ -96,6 +104,9 @@ body, html {
     left: 15%;
     top: 60%;
     transform: translate(-10%, -50%);
+    }
+    .BannerText, p {
+      font-size: 13px;
     }
    }
 
@@ -129,15 +140,7 @@ body, html {
   .home-image {
     display: block;
     width: 100%;
-    height: auto;
-    vertical-align: middle;
-  }
-
-  .companyPhoto {
-    display: block;
-    width: 300px;
-    height: 125px;
-    margin: 0 auto;
+    height: 100%;
   }
   
   .overlay {
@@ -259,13 +262,6 @@ body, html {
    .side-bar nav ul li a:hover {
      color: #a70845;
    }
-   
-  .home-images{
-    display: block;
-    width:300px;
-    height:300px;
-    object-fit: cover;
-  }
 
   .link-images{
     display: block;
@@ -280,7 +276,7 @@ body, html {
     text-decoration: none;
     flex-wrap: wrap;
     flex-direction: row;
-    justify-content: center;
+    justify-content: space-evenly;
     align-items: flex-start;
     padding-left: 2%;
     padding-right: 2%;
@@ -290,7 +286,6 @@ body, html {
   }
 @media screen and (max-width: 500px) {
   .contentcontainer {
-    flex-direction: row;
     gap: 1rem;
     padding-left: 1%;
     padding-right: 1%;
@@ -307,7 +302,19 @@ body, html {
   box-sizing: border-box;
 }
 
-.verticalcontentcontainer {
+.verticalcontentcontainer{
+  display: flex;
+  text-decoration: none;
+  flex-wrap: wrap;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding-left: 1%;
+  padding-right: 1%;
+  gap: 0rem;
+}
+
+.verticalprofile {
     /* display: flex; */
     text-decoration: none;
     flex-direction: column;
@@ -325,17 +332,17 @@ body, html {
     transition: box-shadow 0.3s ease;
   }
 
-.verticalcontentcontainer:hover {
+.verticalprofile:hover {
   box-shadow: 0 4px 10px rgba(160,160,160,0.8);
 }
 
-.verticalcontentcontainer nav ul li a {
+.verticalprofile nav ul li a {
      color: #ff4190;
      text-decoration: none;
      font-size: 18px;
    }
    
-   .verticalcontentcontainer nav ul li a:hover {
+   .verticalprofile nav ul li a:hover {
      color: #a70845;
    }
 
@@ -418,12 +425,16 @@ body, html {
 
 .centertext{
   text-align: center;
+  left: 5%;
+  right: 5%;
+  padding-left: 5%;
+  padding-right: 5%;
 }
 
 .centertext iframe{
   width: 100%;
+  height: 210px;
   max-width: 600px;
-  height: 500px;
 }
 
 .pinktitle{
@@ -441,35 +452,9 @@ body, html {
   .UpcommingPhoto {
     width: 100%;
     max-width: 100%;
-    height: auto;
+    height: 100%;
     object-fit: cover;
     display: block;
-  }
-
-  .form-container {
-    background-color: white;
-    padding: 20px;
-    display: flex;
-    flex-direction: column;
-    align-items: left;
-    margin-left: 10%;
-    width: 75%;
-  }
-  
-
-  input[type="text"],
-  input[type="email"],
-  textarea {
-    width: 100%;
-    margin-top: 5px;
-    border: 1px solid #ddd;
-    font-size: 14px;
-    padding: 8px;
-    box-sizing: border-box;
-  }
-  
-  textarea {
-    resize: vertical;
   }
   
   button {
@@ -589,7 +574,7 @@ a:link, a:hover {
 
 .mySlides img {
   width: 100%;
-  height: auto;
+  height: 100%;
   object-fit: cover;
   display: block;
 }
@@ -651,16 +636,10 @@ a:link, a:hover {
   }
 }
 
-@media screen and (max-width: 600px) {
+@media screen and (max-width: 700px) {
   .slideshow-container {
     width: 100%;
     max-width: 100%;
-  }
-  .mySlides img {
-    height: 250px;
-    width: 100%;
-    max-height: 35vh;
-    object-fit: contain;;
   }
 
   .prev, .next {
