@@ -3,13 +3,25 @@
   <head>
 
     <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-KFYB15VLF8"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
 
+      function gtag() {
+        window.dataLayer.push(arguments);
+      }
+
+      gtag('js', new Date());
       gtag('config', 'G-KFYB15VLF8');
+
+      window.addEventListener('load', function () {
+        setTimeout(function () {
+          const script = document.createElement('script');
+          script.async = true;
+          script.src =
+            'https://www.googletagmanager.com/gtag/js?id=G-KFYB15VLF8';
+          document.head.appendChild(script);
+        }, 3000);
+      }, { once: true });
     </script>
 
     <title>About Us</title>
