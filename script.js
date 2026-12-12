@@ -1,15 +1,36 @@
 document.addEventListener('DOMContentLoaded', function() {
-    const menuButton = document.querySelector('.menu-button');
-    const sideBar = document.querySelector('.side-bar');
-  
-    if (menuButton && sideBar) {
-      menuButton.addEventListener('click', function() {
-        this.classList.toggle('menu-open');
-        sideBar.classList.toggle('open');
+  const menuButton = document.querySelector('.menu-button');
+  const sideBar = document.querySelector('.side-bar');
+
+  if (menuButton && sideBar) {
+    menuButton.addEventListener('click', function() {
+      this.classList.toggle('menu-open');
+      sideBar.classList.toggle('open');
+    });
+  }
+
+  const container = document.querySelectorAll('.ArticleContainer');
+
+  container.forEach(function(container) {
+
+    const opener = container.querySelector('.Opener');
+    const articlebar = container.querySelector('.ArticleBar');
+    const articles = container.querySelectorAll('.closed');
+
+    if (opener && articlebar){
+      opener.addEventListener('click', function(){
+        this.classList.toggle('ArticleOpen');
+        articlebar.classList.toggle('open');
+
+        articles.forEach(function(article){
+          article.classList.toggle('visible');
+        })
       });
     }
-  
+    
   });
+  
+});
 
 
 

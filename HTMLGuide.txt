@@ -1,0 +1,37 @@
+ARTICLE TEMPLATE:
+
+    <!-- ARTICLE FOUR -->
+
+    <div class="ArticleContainer">
+        <div class="contentcontainer">
+
+          <img src="Issues/Issue1/XXX.png" alt="TITLE" class="ArticleCover">
+
+          <div class="writetext">
+            <h3 style="color:deepskyblue">TITLE</h3>
+            <p>By AUTHOR</p>
+          </div>
+
+          <a class="Opener" style="color: deepskyblue;">&#10095;</a>
+
+        </div>
+
+        <!-- ACTUAL ARTICLE -->
+
+        <div class="ArticleBar">
+          <br>
+          <p class = 'closed'>TEXT</p>
+          <p style="color:deepskyblue">SUBTITLE</p>
+          <img src="Issues/Issue1/XXX.jpeg" alt="IMGNAME" width="300px" class="closed ArticleCover">
+          
+          <!-- REFERENCES -->
+
+          <p class = 'closed'>References</p>
+          <div class="ref">
+            <p class = 'closed'><i>BEGINNING, “<a href="LINK" style="color:deepskyblue">REFERENCE</a>,” END.</i></p>
+          </div>
+
+        </div>
+
+        <hr class="CustomDivider" width="100%%" />
+      </div>
