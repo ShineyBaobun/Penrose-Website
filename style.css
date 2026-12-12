@@ -575,7 +575,7 @@ a:link, a:hover {
 .Slab{
     width: 100vw;
     height: 100%;
-    background-color: #ff80c1;
+    background-color: #a70845;
 }
 
 .slideshow-container {
@@ -620,6 +620,10 @@ a:link, a:hover {
   border-radius: 4px 0 0 4px;
 }
 
+.prev:hover, .next:hover {
+  color: #ffe5f6;
+}
+
 .dots-container {
   text-align: center;
   margin-top: 12px;
@@ -637,7 +641,7 @@ a:link, a:hover {
 }
 
 .dot.active, .dot:hover {
-  background-color: #a70845;
+  background-color: #ffe5f6;
 }
 
 .fade {
