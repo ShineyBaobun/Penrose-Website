@@ -345,14 +345,19 @@ body, html {
 }
 
 .verticalprofile nav ul li a {
-     color: #ff4190;
-     text-decoration: none;
-     font-size: 18px;
-   }
+  color: #ff4190;
+  text-decoration: underline;
+  font-size: 18px;
+}
    
-   .verticalprofile nav ul li a:hover {
-     color: #a70845;
-   }
+.verticalprofile nav ul li a:hover {
+  color: #a70845;
+}
+
+.verticalprofile nav ul li a:visited {
+  color: #ff4190;
+}
+
 
 @media screen and (max-width: 500px) {
   .verticalprofile {
@@ -691,6 +696,10 @@ a:link, a:hover {
   transform: rotate(90deg);
 }
 
+.thin{
+  font-size: 50px;
+}
+
 .closed {
   display: none;
 }
@@ -709,7 +718,7 @@ a:link, a:hover {
 }
 
 .ArticleBar.open {
-  max-height: 1000000px;
+  max-height: 5000px;
 }
 
 .ArticleCover {
