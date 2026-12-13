@@ -98,23 +98,6 @@ body, html {
     height: 80px;
   }
 
-  @media screen and (max-width:1000px) {
-    .BannerText, p {
-      font-size: 13px;
-    }
-   }
-
-   @media screen and (max-width:700px) {
-    .BannerText {
-    left: 15%;
-    top: 60%;
-    transform: translate(-10%, -50%);
-    }
-    .BannerText, p {
-      font-size: 16px;
-    }
-   }
-
    .header {
     margin-left: 10%;
    }
@@ -124,13 +107,13 @@ body, html {
    .tile-grid {
     display: flex;
     flex-wrap: wrap;
-    justify-content: center;
+    justify-content: left;
     gap: 30px;
     padding: 40px 20px;
   }
   
   .tile {
-    max-width: 300px;
+    max-width: 230px;
     width: 100%;
   }
   
@@ -288,11 +271,6 @@ body, html {
     padding-bottom: 2%;
     gap: 1rem;
   }
-@media screen and (max-width: 500px) {
-  .contentcontainer iframe{
-    height: 2500px;
-  }
-}
 
 .contentcontainer iframe{
   width: 100%;
@@ -356,17 +334,6 @@ body, html {
 
 .verticalprofile nav ul li a:visited {
   color: #ff4190;
-}
-
-
-@media screen and (max-width: 500px) {
-  .verticalprofile {
-    max-width: 150px;
-  }
-
-  .verticalcontentcontainer p{
-    font-size: 13px;
-  }
 }
 
 .classybuttons{
@@ -449,18 +416,12 @@ body, html {
   color:#ff4190;
   text-align: left;
 }
-
-@media screen and (max-width:500px) {
-  .pinktitle{
-    font-size: 13px;
-  }
-}
   
 
   .writetext {
     flex: 1 1 300px;
     text-align: left;
-    margin: 2%;
+    margin: 1%;
   }
   
   .UpcommingPhoto {
@@ -521,27 +482,6 @@ body, html {
 
 .headerbar h1 {
   margin: 0;
-}
-
-@media screen and (max-width:1400px) {
-  .small {
-    display: none;
-  }
-}
-
-@media screen and (max-width:500px) {
-  .mobileheader {
-    display: none;
-  }
-  .headerbar{
-    padding-top: 4%;
-    padding-bottom: 4%;
-    padding-left: 2%;
-    padding-right: 2%;
-  }
-  .headerbar .writebutton{
-    padding: 15px 10px;
-  }
 }
 
 .links {
@@ -662,24 +602,12 @@ a:link, a:hover {
   }
 }
 
-@media screen and (max-width: 700px) {
-  .slideshow-container {
-    width: 100%;
-    max-width: 100%;
-  }
-
-  .prev, .next {
-    padding: 10px;
-    font-size: 30px;
-  }
-}
-
 .Opener {
   right: 8%;
   border-radius: 4px 0 0 4px;
   cursor: pointer;
   position: absolute;
-  padding: 16px;
+  padding: 10px;
   font-weight: bold;
   font-size: 80px;
   transition: filter 0.3s ease, transform 0.3s ease;
@@ -729,5 +657,74 @@ a:link, a:hover {
 @media screen and (max-width: 700px) {
   .ArticleCover {
     max-width: 200px;
+  }
+  .BannerText {
+  left: 15%;
+  top: 60%;
+  transform: translate(-10%, -50%);
+  }
+  .BannerText, p {
+    font-size: 16px;
+  }
+  .slideshow-container {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .prev, .next {
+    padding: 10px;
+    font-size: 30px;
+  }
+
+  .tile-grid {
+    justify-content: center;
+  }
+  
+  .tile {
+    max-width: 150px;
+    width: 100%;
+  }
+}
+
+@media screen and (max-width:500px) {
+  .pinktitle{
+    font-size: 13px;
+  }
+  .writetext {
+    margin-right:5%;
+  }
+  .contentcontainer iframe{
+    height: 2500px;
+  }
+  .verticalprofile {
+    max-width: 150px;
+  }
+  .verticalcontentcontainer p{
+    font-size: 13px;
+  }
+  .mobileheader {
+    display: none;
+  }
+  .headerbar{
+    padding-top: 4%;
+    padding-bottom: 4%;
+    padding-left: 2%;
+    padding-right: 2%;
+  }
+  .headerbar .writebutton{
+    padding: 15px 10px;
+  }
+}
+
+@media screen and (max-width:1000px) {
+  .BannerText, p {
+    font-size: 13px;
+  }
+  }
+
+
+@media screen and (max-width:1400px) {
+  .small {
+    display: none;
   }
 }
