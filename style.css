@@ -10,7 +10,7 @@ body, html {
 
 
     background-color: #ffffff; 
-    font-family: Lucida Console, Monospace;
+    font-family: Verdana Console, Sans-serif;
    }
    
    /* STYLE TEXT */
@@ -57,7 +57,7 @@ body, html {
    }
 
    .ref{
-    font-size: 10;
+    font-size: 12px;
    }
    
    /* BANNER */
