@@ -1,77 +1,64 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset
-      xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-      xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
-            http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
-<!-- created with Free Online Sitemap Generator www.xml-sitemaps.com -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
+  <url>
+    <loc>https://penrosemagazine.org/</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
 
-<url>
-  <loc>https://penrosemagazine.org/</loc>
-  <lastmod>2026-12-12</lastmod>
-  <priority>1.00</priority>
-</url>
-<url>
-  <loc>https://penrosemagazine.org/writeforus.html</loc>
-  <lastmod>2026-12-13</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://penrosemagazine.org/published.html</loc>
-  <lastmod>2026-12-12</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://penrosemagazine.org/FAQ.html</loc>
-  <lastmod>2026-12-12</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://penrosemagazine.org/Team.html</loc>
-  <lastmod>2026-12-13</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://penrosemagazine.org/Contact.html</loc>
-  <lastmod>2026-12-12</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://penrosemagazine.org/Issue1.html</loc>
-  <lastmod>2026-12-12</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://penrosemagazine.org/Issue2.html</loc>
-  <lastmod>2026-12-13</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://penrosemagazine.org/Newsletter.html</loc>
-  <lastmod>2026-12-12</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://penrosemagazine.org/Partnership.html</loc>
-  <lastmod>2026-12-12</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://penrosemagazine.org/Submit.html</loc>
-  <lastmod>2026-12-12</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://penrosemagazine.org/Volunteering.html</loc>
-  <lastmod>2026-12-13</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://penrosemagazine.org/assets/Issue3.pdf</loc>
-  <lastmod>2025-06-12T08:03:56+00:00</lastmod>
-  <priority>0.64</priority>
-</url>
+  <url>
+    <loc>https://penrosemagazine.org/writeforus.html</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
 
+  <url>
+    <loc>https://penrosemagazine.org/published.html</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+
+  <url>
+    <loc>https://penrosemagazine.org/FAQ.html</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+
+  <url>
+    <loc>https://penrosemagazine.org/Team.html</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+
+  <url>
+    <loc>https://penrosemagazine.org/Contact.html</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+
+  <url>
+    <loc>https://penrosemagazine.org/Issue1.html</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+
+  <url>
+    <loc>https://penrosemagazine.org/Issue2.html</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+
+  <url>
+    <loc>https://penrosemagazine.org/Newsletter.html</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+
+  <url>
+    <loc>https://penrosemagazine.org/Partnership.html</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+
+  <url>
+    <loc>https://penrosemagazine.org/Submit.html</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+
+  <url>
+    <loc>https://penrosemagazine.org/Volunteering.html</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
 
 </urlset>
