@@ -40,6 +40,8 @@ body, html {
     color: rgb(12, 12, 12);
     font-weight: 400;
     font-size: 18.72px;
+    margin-top: 5px;
+    margin-bottom: 5px;
    }
 
    p {
