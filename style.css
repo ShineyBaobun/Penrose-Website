@@ -8,6 +8,8 @@ body, html {
     justify-content: center;
     align-items: center;
 
+    scroll-behavior: smooth;
+
 
     background-color: #ffffff; 
     font-family: Verdana Console, Sans-serif;
@@ -373,7 +375,7 @@ body, html {
 
 .classybuttons:hover{
   border:3px solid #a70845;
-  box-shadow: 0 4px 10px rgba(206, 36, 121, 0.8);
+  box-shadow: 0 7px 15px rgba(72, 0, 26, 0.8);
 }
 
 .verticalgroup{
