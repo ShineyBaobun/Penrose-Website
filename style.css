@@ -293,7 +293,7 @@ body, html {
 .contentcontainer iframe{
   width: 100%;
   max-width: 600px;
-  height: 2100px;
+  height: 2250px;
   box-sizing: border-box;
 }
 
@@ -670,6 +670,12 @@ a:link, a:hover {
 .ArticleCover {
   max-width: 400px;
   height: 100%;
+}
+
+.imagedesc {
+  flex-direction: column;
+  padding:0%;
+
 }
 
 @media screen and (max-width: 700px) {
