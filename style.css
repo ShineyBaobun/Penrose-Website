@@ -340,17 +340,17 @@ body, html {
   box-shadow: 0 4px 10px rgba(160,160,160,0.8);
 }
 
-.verticalprofile nav ul li a {
+.verticalprofile p a {
   color: #ff4190;
   text-decoration: underline;
-  font-size: 18px;
+  transition: color 0.3s ease;
 }
    
-.verticalprofile nav ul li a:hover {
+.verticalprofile p a:hover {
   color: #a70845;
 }
 
-.verticalprofile nav ul li a:visited {
+.verticalprofile p a:visited {
   color: #ff4190;
 }
 
