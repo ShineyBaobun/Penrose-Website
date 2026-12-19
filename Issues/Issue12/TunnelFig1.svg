@@ -1,0 +1,7 @@
+<svg version="1.1" viewBox="0 0 211 98" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"><rect width="211" height="98" fill="#fff"/>
+ <g fill="none" stroke="#000"><path d="m142 54v43m-19-43v43" stroke="#ccc"/>
+ <g stroke="#f00"><path id="a" d="m1 54c12 44 20 44 32 0 13-44 20-44 32 0"/><path d="m142 50c3 1 5 2 8 4 12 9 21 9 32.5 0 9.8-7.6 18.5-8.3 27.6-3"/><use transform="translate(64)" xlink:href="#a"/></g> 
+<path d="m123.5 56v-45h18v46" fill="#fff" stroke="none"/><path d="m123 34.7c5 12 12 12.3 19 15.3" stroke="#00f"/><path d="m1 54h122v-47h19v47h68"/><rect x="1" y="1" width="209" height="96" rx="2" ry="2"/><rect x="120" y="68" width="23" height="10" rx="2" ry="2" fill="#cdf"/></g>
+ <g font-family="Times" font-size="11px"><text x="121" y="77">E&lt;V</text>
+ <g id="b"><rect x="38" y="68" width="23" height="10" rx="3" ry="3" fill="#faa" stroke="#000"/><text x="39" y="77">E&gt;V</text></g>
+<use transform="translate(128)" xlink:href="#b"/></g></svg>

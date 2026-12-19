@@ -678,9 +678,16 @@ a:link, a:hover {
 
 }
 
+.ArticleBar .imagedesc {
+  max-width: 300px;
+}
+
 @media screen and (max-width: 700px) {
   .ArticleCover {
     max-width: 200px;
+  }
+  .imagedesc {
+  max-width: 200px;
   }
   .BannerText {
   left: 15%;
