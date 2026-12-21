@@ -945,11 +945,11 @@
         <div class="ArticleContainer">
             <div class="contentcontainer">
 
-            <img src="Issues/Issue12/XXX.png" alt="TITLE" loading="lazy" class="ArticleCover">
+            <img src="Issues/Issue12/MusicCover.jpeg" alt="The Architecture of Sound: How Fourier Analysis Reveals the Hidden Mathematics of Music" loading="lazy" class="ArticleCover">
 
             <div class="writetext">
-                <h4 style="color:brown">TITLE</h4>
-                <p>By AUTHOR</p>
+                <h4 style="color:brown">The Architecture of Sound: How Fourier Analysis Reveals the Hidden Mathematics of Music</h4>
+                <p>By Olivia Dentith</p>
             </div>
 
             <a class="Opener" style="color: brown;">&#10095;</a>
@@ -959,53 +959,41 @@
             <!-- ACTUAL ARTICLE -->
 
             <div class="ArticleBar closed">
-                <p class = 'closed'>TEXT</p>
-                <p class = 'closed' style="color:brown">SUBTITLE</p>
-                <img src="Issues/Issue12/XXX.jpeg" alt="XXX" width="300px" loading="lazy" class="closed ArticleCover">
-                <p class = 'closed ref'>FIG</p>
+                <p class = 'closed' style="color:brown">Introduction</p>
+                <p class = 'closed'>Many people rely on music each day. Whether it is classical or pop, rock or blues, music can always be associated with emotion. Studies even suggest something much deeper than this, which is that music can be connected to a phenomenon where the brain, by hearing even a single musical note, can devise intricate pathways in the form of different senses. For instance, a person might associate a song with a colour, even if the song has no mention of or imagery alluding to that specific colour [1]. Some studies show that around 4.4% of people exhibit the phenomenon completely, with many more admitting to undergoing a partial experience [2]. Music holds significant importance in society, and exploring the mathematics underpinning this sonic architecture, deeply rooted in the structure of each individual note, helps to gain a deeper understanding of why music is influential to humanity and animals alike. All sound waves can be broken down into their respective parts and studied. The mathematics behind the musical sounds we hear proves extremely functional.</p>
+                <p class = 'closed'>The eardrums, upon hearing music, turn each sound wave into an electrical impulse, allowing the brain to comprehend what it hears by breaking waves into individual parts, allowing them to be analysed. Miniscule bones inside the ear, such as the malleus and incus, magnify variations in air pressure caused by sound waves, creating fluid waves in the cochlea. The cochlea contains thousands of microscopic hair-like structures allowing it to pick up these fluid waves. It also contains the basilar membrane, which provides the inside of the cochlea with spatial arrangements, so that different frequencies vibrate at different regions, separating the sound and making it much easier for the brain to perceive [3]. The cochlea hair cells then convert the mechanical fluid waves into electrical signals and pass them through neural pathways to reach the brain. This process has complex biological similarity to a mathematical method known as Fourier analysis.</p>
+                <p class = 'closed' style="color:brown">Fourier Analysis</p>
+                <p class = 'closed'>Fourier analysis can be defined as the study of converting complex waves into their sinusoidal components. Sinusoidal components include sine and cosine [4]. Invented by Joseph Fourier in the early 1800s, this technique entertains many uses, such as audio and music processing, medical imaging, or even solving complex partial differential equations. Many trigonometric identities, for example, Cos(A+B) = CosA CosB - SinA SinB, or even the double angle formula, are great examples of how waves can be broken into sinusoidal components. They show that each phase shift of a wave can be broken down into combinations of pure sine and cosine waves.</p>
+                <p class = 'closed'>These identities are an example of Fourier series, which is used to break waves down when they have a finite range and are periodic. If a function is periodic, then it must satisfy the equation f(t+T) = f(t) for all values of t, where T is the period [5]. If the function does not satisfy this equation, then it is non periodic. For analysing non periodic signals, a process called the Fourier transform is most often used, which is much more mathematically intricate than the processes used in Fourier series. It is important to note, however, that the Fourier transform can be used for both periodic and non-periodic functions as well as infinite or finite functions, via analysing the frequency content of a signal, whilst Fourier series can only be used for periodic, infinite and finite functions.</p>
+                <img src="Issues/Issue12/MusicFig1.jpg" alt="MusicFig1" width="300px" loading="lazy" class="closed ArticleCover">
+                <p class = 'closed ref'>Figure 1. A Trigonometric Fourier series of period 2 pi, where f(x) represents the target function, and cos(nx) and sin(nx) represent the broken down components of the original wave.</p>
+                <p class = 'closed' style="color:brown">Fourier Transform</p>
+                <p class = 'closed'>If two sounds at exactly the same pitch are played, it can be proven by showing that they have the same frequency, as the number of oscillations per second would be exactly the same. This proves as a useful tool for analysing sound; however, things become more complicated when a chord is played. If a sound wave is plotted on a graph, typically the x-axis would represent time and the y-axis would represent amplitude. As all notes in a chord are different, the wave formed by this chord would be irregular and difficult to gain information from. To combat this, a process called the Fourier transform is used. This acts as a mathematical domain change, as the x-axis changes from time to frequency. This results in each individual note of the chord having its own respective peak on the graph, making it much easier to visualise and interpret the music [6]. Aside from separating notes, Fourier transform can also be used for helping to determine what instrument is played judging by its resulting graph.</p>
+                <img src="Issues/Issue12/MusicFig2.webp" alt="MusicFig2" width="300px" loading="lazy" class="closed ArticleCover">
+                <p class = 'closed ref'>Figure 2. A Fourier transform equation using ordinary frequency.</p>
+                <p class = 'closed' style="color:brown">Timbre</p>
+                <p class = 'closed'>People often wonder why the same note, played on two different instruments, sounds different. The answer to this lies in a feature of every musical instrument: the timbre. One element of the timbre of an instrument is its harmonics. Every note, when played, has its own fundamental frequency, called the first harmonic. It also vibrates at numerous other frequencies, calculated by adding its fundamental frequency to itself over and over again. Different instruments can produce the same fundamental frequency, yet have different harmonics and harmonic structure, making them sound different. It is also possible for a sound to be inharmonic, in which case its frequencies are not integer multiples of its fundamental frequency. Part of the reason that different instruments sound different is because their respective frequencies exist in different ratios to their fundamental frequency. </p>
+                <p class = 'closed'>Another feature of an instrument’s timbre is its envelope, measured in 4 parts: attack, the time taken for the note to reach its full intensity; decay, the time taken for the note to fade from its peak to sustain level; sustain, the amplitude level maintained after the decay stage; and release, the time taken for a note to fade to silence after it is released. These features combined lead to different instruments having different sounds, even when the same note is played, as they have different harmonics and envelopes, in turn resulting in different timbres [7]. </p>
+                <p class = 'closed'>Because of this fundamental difference in the sounds of different instruments, Fourier analysis and the Fourier transform can be used to tell what instrument a specific sound wave is being played on. Each instrument has unique frequencies and envelopes, so by observing peaks in both the fundamental frequency and all frequencies exhibited by a Fourier transform graph, instrumentation can be partially deduced. However, taking into account the attack, decay, sustain and release of each note on a regular sound graph needs to be done as well to gain a good indication of the instrument being used. This means that it is sometimes possible to identify an instrument from a Fourier transform graph alone, but most of the time further information about the attack, sustain, decay and release of the individual notes are needed. This is vital in learning about the mathematics of music, but, what may be even more useful is to consider the equations governing the vibrations themselves. </p>
+                <p class = 'closed' style="color:brown">The Use of Fourier Analysis in Solving Partial Differential Equations</p>
+                <p class = 'closed'>One of the most revolutionary abilities of the Fourier transform is its ability to solve partial differential equations: mathematical equations that involve two or more independent variables [8]. Examples of partial differential equations may include the wave equation, the diffusion equation or Schrödinger’s equation, which also can contain ordinary derivatives if converted to the time-independent Schrödinger’s equation.</p>
+                <p class = 'closed'>The Fourier transform is seen as an example of an integral transform: a way to solve partial differential equations. By mathematically changing the domain of the function, simpler equations can be formed, often with less independent variables. An example of this also lies in differentiation, as the Fourier transform can simplify differentiation by converting the calculus involved into algebraic multiplication, making the process much easier and more efficient. Performing a Fourier transform on a partial differential equation allows it to be streamlined, enabling information about the wave function and any existing boundaries to be calculated [9]. However, initial conditions and boundary conditions need to be considered and taken into account throughout the whole Fourier transform.</p>
+                <p class = 'closed' style="color:brown">Conclusion</p>
+                <p class = 'closed'>Pioneering research on Fourier analysis has allowed for many advancements in society, such as significant improvements in medical imaging such as MRI scans via turning the radio signals picked up by the scanner into an anatomical picture, solving partial differential equations, earthquake analysis and monitoring, or even nuclear detection. With many roles that Fourier analysis relates to in the world, primarily in music yet ranging to mathematics, medicine, geography and politics, it proves to be a versatile solution to many problems the earth faces, and may even pose solutions to future issues if used correctly. The hidden mathematics of music varies vastly past Fourier analysis; however, knowledge of Fourier analysis provides vital insight not only into the world of music, but also into architecture.</p>
                 
                 <!-- REFERENCES -->
 
                 <p class = 'closed'>References</p>
                 <div class="ref">
-                    <p class = 'closed'><i>BEGIN, “<a href="LINK" style="color:brown">TITLE</a>,” END.</i></p>
-
-                </div>
-
-            </div>
-
-            <hr class="CustomDivider" width="100%%" />
-        </div>
-
-        <!-- ARTICLE Pola Miarowski -->
-
-        <div class="ArticleContainer">
-            <div class="contentcontainer">
-
-            <img src="Issues/Issue12/XXX.png" alt="TITLE" loading="lazy" class="ArticleCover">
-
-            <div class="writetext">
-                <h4 style="color:brown">TITLE</h4>
-                <p>By AUTHOR</p>
-            </div>
-
-            <a class="Opener" style="color: brown;">&#10095;</a>
-
-            </div>
-
-            <!-- ACTUAL ARTICLE -->
-
-            <div class="ArticleBar closed">
-                <p class = 'closed'>TEXT</p>
-                <p class = 'closed' style="color:brown">SUBTITLE</p>
-                <img src="Issues/Issue12/XXX.jpeg" alt="XXX" width="300px" loading="lazy" class="closed ArticleCover">
-                <p class = 'closed ref'>FIG</p>
-                
-                <!-- REFERENCES -->
-
-                <p class = 'closed'>References</p>
-                <div class="ref">
-                    <p class = 'closed'><i>BEGIN, “<a href="LINK" style="color:brown">TITLE</a>,” END.</i></p>
+                    <p class = 'closed'><i>[1] D. J. Levitin, This Is Your Brain on Music: The Science of a Human Obsession. New York, NY, USA: Dutton, 2006.</i></p>
+                    <p class = 'closed'><i>[2] U. P. Music, “<a href="https://www.universalproductionmusic.com/en-gb/news/synaesthesia-music-and-colour" style="color:brown">Synaesthesia: The Psychology of Music and Colour,</a>” Universal Production Music, Dec. 13, 2024. </i></p>
+                    <p class = 'closed'><i>[3] Johns Hopkins Medicine, “<a href="https://www.hopkinsmedicine.org/health/conditions-and-diseases/how-the-ear-works" style="color:brown">How the Ear Works,</a>” Johns Hopkins Medicine. </i></p>
+                    <p class = 'closed'><i>[4] J. D. Kropotov, “<a href="https://doi.org/10.1016/j.clinph.2018.03.013" style="color:brown">Methods of Analysisof Background EEG,</a>” in Quantitative EEG, Event-Related Potentials and Neurotherapy. Amsterdam, The Netherlands: Academic Press, 2009, pp. 116–160. </i></p>
+                    <p class = 'closed'><i>[5] J. A. Peacock, “<a href="https://www.roe.ac.uk/japwww/teaching/fourier/fourier1314.pdf" style="color:brown">Fourier Analysis,</a>” School of Physics and Astronomy, University of Edinburgh, U.K., 2013/14.</i></p>
+                    <p class = 'closed'><i>[6] A. Liu, “<a href="https://www.youtube.com/watch?v=FOOQrrOo-II" style="color:brown">The Math Behind Fourier Transforms & Music,</a>” Dec. 13, 2022. </i></p>
+                    <p class = 'closed'><i>[7] K. Mathias, “Why Do Instruments Sound Different?,” Audio University. audiouniversityonline.com/why-do-instruments-sound-different/</i></p>
+                    <p class = 'closed'><i>[8] A. Polyanin, W. Schiesser, and A. Zhurov, “<a href="http://dx.doi.org/10.4249/scholarpedia.4605" style="color:brown">Partial Differential Equation,</a>” Scholarpedia, vol. 3, no. 10, p. 4605, 2008. </i></p>
+                    <p class = 'closed'><i>[9] J. A. Peacock, “<a href="https://www.roe.ac.uk/japwww/teaching/fourier/fourier_lectures_part5.pdf" style="color:brown">Fourier Analysis: Lecture 17 - Partial Differential Equations and Fourier Methods,</a>” University of Edinburgh, U.K. </i></p>
 
                 </div>
 
@@ -1070,6 +1058,43 @@
                     <p class = 'closed'><i>[6] N. Pandey and M. Cascella, “<a href="https://www.ncbi.nlm.nih.gov/books/NBK545311/" style="color:brown">Beta Lactam Antibiotics,</a>” National Library of Medicine, Jun. 04, 2023. </i></p>
                     <p class = 'closed'><i>[7] Frédéric Cawez et al., “<a href="https://doi.org/10.1128/aac.01499-22." style="color:brown">Development of Nanobodies as Theranostic Agents against CMY-2-Like Class C β-Lactamases,</a>” Antimicrobial Agents and Chemotherapy, vol. 67, no. 4, Mar. 2023. </i></p>
                     <p class = 'closed'><i>[8] M. Petersson, Sandra Wingaard Thrane, L. Gram, Serge Muyldermans, and Andreas Hougaard Laustsen, “<a href="https://doi.org/10.1016/j.tibtech.2023.01.015." style="color:brown">Orally delivered single-domain antibodies against gastrointestinal pathogens,</a>” Trends in Biotechnology, vol. 41, no. 7, pp. 875–886, Jul. 2023.  </i></p>
+
+                </div>
+
+            </div>
+
+            <hr class="CustomDivider" width="100%%" />
+        </div>
+
+        <!-- ARTICLE Pola Miarowski -->
+
+        <div class="ArticleContainer">
+            <div class="contentcontainer">
+
+            <img src="Issues/Issue12/XXX.png" alt="TITLE" loading="lazy" class="ArticleCover">
+
+            <div class="writetext">
+                <h4 style="color:brown">TITLE</h4>
+                <p>By AUTHOR</p>
+            </div>
+
+            <a class="Opener" style="color: brown;">&#10095;</a>
+
+            </div>
+
+            <!-- ACTUAL ARTICLE -->
+
+            <div class="ArticleBar closed">
+                <p class = 'closed'>TEXT</p>
+                <p class = 'closed' style="color:brown">SUBTITLE</p>
+                <img src="Issues/Issue12/XXX.jpeg" alt="XXX" width="300px" loading="lazy" class="closed ArticleCover">
+                <p class = 'closed ref'>FIG</p>
+                
+                <!-- REFERENCES -->
+
+                <p class = 'closed'>References</p>
+                <div class="ref">
+                    <p class = 'closed'><i>BEGIN, “<a href="LINK" style="color:brown">TITLE</a>,” END.</i></p>
 
                 </div>
 
