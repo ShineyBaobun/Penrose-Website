@@ -177,60 +177,6 @@
         <div class="ArticleContainer">
             <div class="contentcontainer">
 
-            <img src="Issues/Issue2/GameCover.png" alt="How Game Engines Work" class="ArticleCover">
-
-            <div class="writetext">
-                <h4 style="color:darkblue">How Game Engines Work</h4>
-                <p>By Denys Zazuliak</p>
-            </div>
-
-            <a class="Opener" style="color: darkblue;">&#10095;</a>
-
-            </div>
-
-            <!-- ACTUAL ARTICLE -->
-
-            <div class="ArticleBar closed">
-            <br>
-            <p class = 'closed'>The video games industry is one of the biggest industries on the planet. This has driven teams to make products more efficiently while still keeping the high quality achieved by programming everything manually. As a result, the idea for game engines was formed.</p>
-            <p class = 'closed'>Game engines were aimed to help the programmers skip the area of development that included basics such as colour display, matrices, vector management, and collision. This allows programmers to focus on improving the gameplay or mechanics of the game. The core functionality of game engines may include: a rendering engine for 2D or 3D graphics, a physics engine or collision response, animation tools, artificial intelligence, and audio engines [1]. Hence, the creation process is easier by providing reusable software components inside an integrated development environment (IDE).</p>
-            <p class = 'closed'>All game engines use some form of interface that allows them to render graphics more easily. Examples of such interfaces are OpenGL, DirectX 11, Vulkan, DirectX 12, the last 2 of which are modern but fundamentally have the same purpose. These applications are known as graphics Software Development Kits (SDKs) or graphics application programming interfaces (APIs) [2]. </p>
-            <p class = 'closed'>Graphics API is a program library designed to aid in rendering computer graphics to a monitor. This typically involves providing optimized versions of functions that handle common rendering tasks. When an image is displayed on a monitor it is rendered on a back buffer. Before it can be displayed, all the data given has to be rendered first, only then can the back buffer be swapped with what is seen on the screen, known as the front buffer [2]. Though it is possible to write a gaming engine without them, it requires a custom counterpart.</p>
-            <p class = 'closed'>These APIs can be used to display almost any shape. This works by breaking them down into triangles and storing the coordinates of unique vertices. When displaying any object the data goes through a graphic pipeline. The pipeline consists of an input assembler, vertex shader, pixel shader and output merger. The first stage prepares the inputs by changing their format from raw data supplied by clients into a standardized internal representation of data understood by the API [3]. </p>
-            <p class = 'closed'>The data (e.g. coordinates) then gets mapped onto the screen in the vertex shader phase in which 3D vertex coordinates are mapped onto a 2D plane. Lighting calculations are then used to determine how light appears at each vertex before applying textures to the models [3]. Following the vertex shader phase, data will undergo the pixel shader stage, which includes graphical processing units (GPU) rendering an image and processing all vertices, whilst simultaneously rendering all the pixels using an algorithm called single instruction or multiple data [3]. In the output merger stage the shapes are merged with the back and depth buffers. Finally, the back buffer is swapped with the front buffer and the image is rendered.</p>
-            <p class = 'closed'>3D games require a way to control what is being shown on the screen. The screen, camera and perspective are represented as matrices, which due to not being commutative, have to be updated before everything else in order to properly render an image. This causes rendering to require extensive linear algebra as well as computer science to be applied in order to achieve adequate results.</p>
-            <p class = 'closed'>Collision detection and rigid body dynamics, known simply as ‘physics’, are provided by physics SDKs such as Havok, a popular industrial-strength physics and collision engine; PhysX, a multi-physics engine that simulates autonomous physics; and Open Dynamics Engine (ODE); an open source physics engine used to simulate rigid bodies physics and detect collisions [1]. It requires a significant amount of math to program physics in the game engine. </p>
-            <p class = 'closed'>In order to move a basic object (e.g. a cube) either kinematics or forces can be used, both of which require intermediate physics knowledge despite having useful tools such as physics SDKs [4]. Though there are many physics game engines which allow for more complicated physics, it is important to note that game engines typically contain their own built in physics.</p>
-            <p class = 'closed'>When displaying graphics some computers struggle to keep up with the constant updates that occur on screen. To accommodate for this, a front buffer and a few back buffers can be applied to game engines, allowing consecutive graphics to be presented more fluidly in a process known as double buffering. Back buffers are used to copy the information from the front buffer before the program makes changes on the back buffer. After all the changes have been made, the front buffer swaps places with the back buffer [5].</p>
-            <p class = 'closed'>Another optimization method is to not display objects that are outside of the camera’s perspective and do not have a function. For example, when displaying two cubes in 3D space and one of them is behind the other, there is no need to map hidden vertices and lines on the screen. To solve this problem the hidden-line removal algorithm is used by computing depth values and removing lines hidden by other surfaces [6]. This allows game engines to run more efficiently and to prioritize more important tasks as well as for smoother graphics.</p>
-            <p class = 'closed'>Game engines require deep understanding of how to make the game and despite providing incredible functionality. However, for some companies or teams, there are still limitations. When developing a game, specific functionality, which is not provided or supported in any available game engines, might be needed. For example, when making a game takes input from a musical instrument (e.g. what string was pressed down on a guitar), a customized game engine might be required. </p>
-            <p class = 'closed'>Though the process of creating game engines from scratch can be immensely time consuming, it can provide applications that are perfect for whatever purpose it is needed for. This also allows the game engines to be changed or adapted in case additional functionality is required or a bug needs fixing. Additionally, some programmers may create their own game engines as an opportunity to practice and learn. However, beyond this, it is uncommon for original game engines to be created.</p>
-            <p class = 'closed'>Overall, the evolution of game engines revolutionized game development by providing the majority of required tools and helping programmers focus on how to make games have a more immersive experience rather than on building up the basics. As technologies that go into game development improve, the creation of increasingly more complex and enjoyable games can be furthered.</p>
-
-  
-            
-            <!-- REFERENCES -->
-
-            <p class = 'closed'>References</p>
-            <div class="ref">
-                <p class = 'closed'><i>[1] J.G. Gregory, “<a href="LINK" style="color:darkblue">Game Engine Architecture (second edition)</a>,” Mar. 2017.</i></p>
-                <p class = 'closed'><i>[2] M.G. Goodwin, “<a href="LINK" style="color:darkblue">What is an API</a>,” Apr. 9, 2024.</i></p>
-                <p class = 'closed'><i>[3] “<a href="LINK" style="color:darkblue">Graphic Pipeline</a>,” Microsoft Learn, Feb 24, 2022.</i></p>
-                <p class = 'closed'><i>[4] “<a href="LINK" style="color:darkblue">Physics Components</a>,” Unreal Engine..</i></p>
-                <p class = 'closed'><i>[5] D.W. Wilson, “<a href="LINK" style="color:darkblue">Triple buffering : why we love it</a>,” Jun. 26, 2009.</i></p>
-                <p class = 'closed'><i>[6] BEGINNING, “<a href="LINK" style="color:darkblue">HiddenSurface and Hidden Line</a>,” The University of British Columbia.</i></p>
-            </div>
-
-            </div>
-
-            <hr class="CustomDivider" width="100%%" />
-        </div>
-
-        <!-- ARTICLE FOUR -->
-
-        <div class="ArticleContainer">
-            <div class="contentcontainer">
-
             <img src="Issues/Issue2/SupernovaeCover.jpg" alt="The Effects of Supernovae On Our Understanding of the Universe" class="ArticleCover">
 
             <div class="writetext">
@@ -278,6 +224,60 @@
                 <p class = 'closed'><i>[4] R. P. Kirshner and J. Kwan, "Distances to extragalactic supernovae," Astrophysical Journal, vol. 193, pp. 27-36, 1974.</i></p>
                 <p class = 'closed'><i>[5] G. T. David Branch, "Type Ia Supernovae as Standard Candles," Annual review of astronomy and astrophysics, vol. 30, pp. 359-389, 1992. </i></p>
 
+            </div>
+
+            </div>
+
+            <hr class="CustomDivider" width="100%%" />
+        </div>
+
+        <!-- ARTICLE FOUR -->
+
+        <div class="ArticleContainer">
+            <div class="contentcontainer">
+
+            <img src="Issues/Issue2/GameCover.png" alt="How Game Engines Work" class="ArticleCover">
+
+            <div class="writetext">
+                <h4 style="color:darkblue">How Game Engines Work</h4>
+                <p>By Denys Zazuliak</p>
+            </div>
+
+            <a class="Opener" style="color: darkblue;">&#10095;</a>
+
+            </div>
+
+            <!-- ACTUAL ARTICLE -->
+
+            <div class="ArticleBar closed">
+            <br>
+            <p class = 'closed'>The video games industry is one of the biggest industries on the planet. This has driven teams to make products more efficiently while still keeping the high quality achieved by programming everything manually. As a result, the idea for game engines was formed.</p>
+            <p class = 'closed'>Game engines were aimed to help the programmers skip the area of development that included basics such as colour display, matrices, vector management, and collision. This allows programmers to focus on improving the gameplay or mechanics of the game. The core functionality of game engines may include: a rendering engine for 2D or 3D graphics, a physics engine or collision response, animation tools, artificial intelligence, and audio engines [1]. Hence, the creation process is easier by providing reusable software components inside an integrated development environment (IDE).</p>
+            <p class = 'closed'>All game engines use some form of interface that allows them to render graphics more easily. Examples of such interfaces are OpenGL, DirectX 11, Vulkan, DirectX 12, the last 2 of which are modern but fundamentally have the same purpose. These applications are known as graphics Software Development Kits (SDKs) or graphics application programming interfaces (APIs) [2]. </p>
+            <p class = 'closed'>Graphics API is a program library designed to aid in rendering computer graphics to a monitor. This typically involves providing optimized versions of functions that handle common rendering tasks. When an image is displayed on a monitor it is rendered on a back buffer. Before it can be displayed, all the data given has to be rendered first, only then can the back buffer be swapped with what is seen on the screen, known as the front buffer [2]. Though it is possible to write a gaming engine without them, it requires a custom counterpart.</p>
+            <p class = 'closed'>These APIs can be used to display almost any shape. This works by breaking them down into triangles and storing the coordinates of unique vertices. When displaying any object the data goes through a graphic pipeline. The pipeline consists of an input assembler, vertex shader, pixel shader and output merger. The first stage prepares the inputs by changing their format from raw data supplied by clients into a standardized internal representation of data understood by the API [3]. </p>
+            <p class = 'closed'>The data (e.g. coordinates) then gets mapped onto the screen in the vertex shader phase in which 3D vertex coordinates are mapped onto a 2D plane. Lighting calculations are then used to determine how light appears at each vertex before applying textures to the models [3]. Following the vertex shader phase, data will undergo the pixel shader stage, which includes graphical processing units (GPU) rendering an image and processing all vertices, whilst simultaneously rendering all the pixels using an algorithm called single instruction or multiple data [3]. In the output merger stage the shapes are merged with the back and depth buffers. Finally, the back buffer is swapped with the front buffer and the image is rendered.</p>
+            <p class = 'closed'>3D games require a way to control what is being shown on the screen. The screen, camera and perspective are represented as matrices, which due to not being commutative, have to be updated before everything else in order to properly render an image. This causes rendering to require extensive linear algebra as well as computer science to be applied in order to achieve adequate results.</p>
+            <p class = 'closed'>Collision detection and rigid body dynamics, known simply as ‘physics’, are provided by physics SDKs such as Havok, a popular industrial-strength physics and collision engine; PhysX, a multi-physics engine that simulates autonomous physics; and Open Dynamics Engine (ODE); an open source physics engine used to simulate rigid bodies physics and detect collisions [1]. It requires a significant amount of math to program physics in the game engine. </p>
+            <p class = 'closed'>In order to move a basic object (e.g. a cube) either kinematics or forces can be used, both of which require intermediate physics knowledge despite having useful tools such as physics SDKs [4]. Though there are many physics game engines which allow for more complicated physics, it is important to note that game engines typically contain their own built in physics.</p>
+            <p class = 'closed'>When displaying graphics some computers struggle to keep up with the constant updates that occur on screen. To accommodate for this, a front buffer and a few back buffers can be applied to game engines, allowing consecutive graphics to be presented more fluidly in a process known as double buffering. Back buffers are used to copy the information from the front buffer before the program makes changes on the back buffer. After all the changes have been made, the front buffer swaps places with the back buffer [5].</p>
+            <p class = 'closed'>Another optimization method is to not display objects that are outside of the camera’s perspective and do not have a function. For example, when displaying two cubes in 3D space and one of them is behind the other, there is no need to map hidden vertices and lines on the screen. To solve this problem the hidden-line removal algorithm is used by computing depth values and removing lines hidden by other surfaces [6]. This allows game engines to run more efficiently and to prioritize more important tasks as well as for smoother graphics.</p>
+            <p class = 'closed'>Game engines require deep understanding of how to make the game and despite providing incredible functionality. However, for some companies or teams, there are still limitations. When developing a game, specific functionality, which is not provided or supported in any available game engines, might be needed. For example, when making a game takes input from a musical instrument (e.g. what string was pressed down on a guitar), a customized game engine might be required. </p>
+            <p class = 'closed'>Though the process of creating game engines from scratch can be immensely time consuming, it can provide applications that are perfect for whatever purpose it is needed for. This also allows the game engines to be changed or adapted in case additional functionality is required or a bug needs fixing. Additionally, some programmers may create their own game engines as an opportunity to practice and learn. However, beyond this, it is uncommon for original game engines to be created.</p>
+            <p class = 'closed'>Overall, the evolution of game engines revolutionized game development by providing the majority of required tools and helping programmers focus on how to make games have a more immersive experience rather than on building up the basics. As technologies that go into game development improve, the creation of increasingly more complex and enjoyable games can be furthered.</p>
+
+  
+            
+            <!-- REFERENCES -->
+
+            <p class = 'closed'>References</p>
+            <div class="ref">
+                <p class = 'closed'><i>[1] J.G. Gregory, “<a href="LINK" style="color:darkblue">Game Engine Architecture (second edition)</a>,” Mar. 2017.</i></p>
+                <p class = 'closed'><i>[2] M.G. Goodwin, “<a href="LINK" style="color:darkblue">What is an API</a>,” Apr. 9, 2024.</i></p>
+                <p class = 'closed'><i>[3] “<a href="LINK" style="color:darkblue">Graphic Pipeline</a>,” Microsoft Learn, Feb 24, 2022.</i></p>
+                <p class = 'closed'><i>[4] “<a href="LINK" style="color:darkblue">Physics Components</a>,” Unreal Engine..</i></p>
+                <p class = 'closed'><i>[5] D.W. Wilson, “<a href="LINK" style="color:darkblue">Triple buffering : why we love it</a>,” Jun. 26, 2009.</i></p>
+                <p class = 'closed'><i>[6] BEGINNING, “<a href="LINK" style="color:darkblue">HiddenSurface and Hidden Line</a>,” The University of British Columbia.</i></p>
             </div>
 
             </div>
