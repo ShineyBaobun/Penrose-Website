@@ -293,7 +293,7 @@ body, html {
 .contentcontainer iframe{
   width: 100%;
   max-width: 600px;
-  height: 2250px;
+  height: 2800px;
   box-sizing: border-box;
 }
 
@@ -412,7 +412,7 @@ body, html {
   flex-wrap: wrap;
   flex-direction: row;
   justify-content:left;
-  align-items: flex-start;
+  align-items: stretch;
   padding: 1%;
   gap: 1rem;
   box-sizing: border-box;
@@ -423,6 +423,11 @@ body, html {
   flex: 1 1 200px;
   min-width: 0;
   box-sizing: border-box;
+}
+
+.horizantalgroup > .verticalprofile {
+  align-items: flex-start;
+  align-self: flex-start;
 }
 
 .centertext{
@@ -724,6 +729,11 @@ a:link, a:hover {
     max-width: 150px;
     width: 100%;
   }
+
+  .Opener {
+    border-radius: 4px 0 0 4px;
+    padding: 5px;
+  }
 }
 
 @media screen and (max-width:500px) {
@@ -737,7 +747,7 @@ a:link, a:hover {
     height: 2500px;
   }
   .verticalprofile {
-    max-width: 140px;
+    max-width: 130px;
     min-height: 0px;
   }
   .verticalcontentcontainer p{
